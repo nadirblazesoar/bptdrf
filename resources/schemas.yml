@@ -1,0 +1,31 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+resources:
+  schemas:
+    bronze:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}bronze
+      comment: Raw data as ingested (EIA, reference data, AIS landing table), append-only
+    silver:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}silver
+      comment: Cleaned and validated data
+    quality:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}quality
+      comment: Quarantine tables, reference integrity checks and data quality metrics
+    gold:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}gold
+      comment: Star schema for analytics, filtered and masked by access policy
+    security:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}security
+      comment: Access policy table, row filter and column mask functions
+    live:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}live
+      comment: Live AIS serving tables for the live map (current position and static data per ship)
+    rag:
+      catalog_name: ${var.catalog}
+      name: ${var.schema_prefix}rag
+      comment: Search-ready EIA article chunks, the vector search index and the assistant's request log

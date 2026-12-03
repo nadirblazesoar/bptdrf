@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+dash>=4.5,<5
+dash-leaflet>=1.1,<2
+gunicorn>=23
+databricks-sql-connector>=4
+databricks-sdk
+pandas
